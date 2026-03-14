@@ -1,0 +1,53 @@
+PENJELASAN PROGRAM SISTEM KENDARAAN
+
+Program ini dibuat menggunakan konsep Object Oriented Programming (OOP) dengan menerapkan konsep inheritance atau pewarisan. Program bertujuan untuk membuat sistem sederhana yang dapat menampilkan informasi kendaraan serta bunyi dari masing-masing jenis kendaraan.
+
+1. Class Kendaraan
+
+Class Kendaraan merupakan superclass atau kelas induk. Class ini digunakan sebagai dasar untuk membuat objek kendaraan. Pada class ini terdapat dua atribut yaitu merk dan tahun yang digunakan untuk menyimpan informasi kendaraan.
+
+Class Kendaraan juga memiliki method info_kendaraan() yang berfungsi untuk menampilkan informasi mengenai merk dan tahun kendaraan.
+
+2. Class Mobil
+
+Class Mobil merupakan subclass atau kelas turunan dari class Kendaraan. Class ini mewarisi atribut dan method dari class Kendaraan menggunakan konsep inheritance.
+
+Selain atribut yang diwarisi dari class Kendaraan, class Mobil memiliki atribut tambahan yaitu jumlah_pintu yang digunakan untuk menyimpan jumlah pintu pada mobil.
+
+Class Mobil juga memiliki method bunyi() yang berfungsi untuk menampilkan bunyi kendaraan mobil yaitu “Brumm Brumm”.
+
+Pada class ini juga terdapat method info_kendaraan() yang memanggil method dari class induk menggunakan fungsi super(), kemudian menambahkan informasi jumlah pintu mobil.
+
+3. Class Motor
+
+Class Motor juga merupakan subclass dari class Kendaraan. Class ini mewarisi atribut merk dan tahun dari class Kendaraan.
+
+Class Motor memiliki atribut tambahan yaitu tipe_motor yang digunakan untuk menyimpan jenis motor, misalnya sport atau matic.
+
+Selain itu class Motor memiliki method bunyi() yang berfungsi menampilkan bunyi kendaraan motor yaitu “Ngeeeng”.
+
+Method info_kendaraan() pada class ini juga memanggil method dari class induk menggunakan super() lalu menampilkan informasi tipe motor.
+
+4. Pembuatan Objek
+
+Pada bagian akhir program dibuat dua objek yaitu mobil1 dan motor1.
+
+Objek mobil1 dibuat dari class Mobil dengan data:
+merk = Toyota
+tahun = 2022
+jumlah_pintu = 4
+
+Objek motor1 dibuat dari class Motor dengan data:
+merk = Honda
+tahun = 2021
+tipe_motor = Sport
+
+5. Menjalankan Method
+
+Setelah objek dibuat, program memanggil method info_kendaraan() untuk menampilkan informasi kendaraan dan method bunyi() untuk menampilkan suara kendaraan dari masing-masing objek.
+
+Dengan demikian program dapat menampilkan informasi kendaraan mobil dan motor beserta bunyinya.
+
+Kesimpulan
+
+Program ini berhasil menerapkan konsep inheritance dalam pemrograman berorientasi objek. Class Mobil dan Motor dapat mewarisi atribut dan method dari class Kendaraan sehingga kode menjadi lebih terstruktur, mudah dipahami, dan mengurangi pengulangan penulisan kode.
